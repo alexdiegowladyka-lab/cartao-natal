@@ -1,0 +1,26 @@
+CARTÃO DE NATAL - GALERIA E PLAYLIST AUTOMÁTICAS
+
+FOTOS E VÍDEOS
+1. Copie fotos e vídeos para a pasta fotos.
+
+MÚSICAS
+2. Copie suas músicas para a pasta musicas. A ordem é alfabética/natural; use prefixos 01, 02, 03 para escolher a sequência.
+
+ATUALIZAR
+3. Execute gerar-galeria.bat. Ele atualiza galeria.json e playlist.json.
+4. Teste o projeto em um servidor local (por exemplo, Live Server no VS Code).
+5. Publique novamente a pasta no Cloudflare Pages.
+
+O player fica no cartão inteiro e continua tocando quando a pessoa navega entre a carta e a galeria, pois essas páginas são exibidas dentro da mesma janela. Em celulares, o navegador exige uma interação do usuário para liberar áudio; o primeiro toque/clique no cartão tenta iniciar a playlist. Se não iniciar, basta tocar no botão ▶ do player.
+
+Apenas use músicas que você tenha autorização para disponibilizar no site.
+
+
+SENHA DE ENTRADA
+- A tela inicial pede uma senha antes de mostrar o cartão.
+- Senha configurada: naluzi123
+- Para trocar, abra index.html e altere o valor PASSWORD no último script.
+- Esta é uma barreira simples de interface, não uma proteção de segurança:
+  como o site usa GitHub Pages, a senha pode ser encontrada por alguém
+  que inspecione os arquivos publicados. Os arquivos de mídia também
+  continuam acessíveis por seus endereços diretos.

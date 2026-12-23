@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Algumas lembranças especiais.">
+  <title>Algumas lembranças</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page gallery-page">
+    <p class="eyebrow">PEQUENOS MOMENTOS, BOAS LEMBRANÇAS</p>
+    <header class="gallery-heading">
+      <h1>Alguns momentos<br><em>especiais</em></h1>
+      <p>Um pequeno álbum de lembranças que merecem ser guardadas.</p>
+    </header>
+
+    <!-- A galeria é preenchida automaticamente pelo script.js usando galeria.json. -->
+    <section class="photo-grid" id="mediaGrid" aria-label="Galeria de fotos e vídeos">
+      <p class="gallery-loading" id="galleryStatus">Carregando nossas lembranças...</p>
+    </section>
+
+    <p class="gallery-note">Cada lembrança guarda um pedacinho de uma história. ♡</p>
+    <nav class="gallery-navigation">
+      <a href="carta.html" target="conteudo">← Voltar à carta</a>
+      <a class="button" href="inicio.html" target="conteudo">Voltar ao início ↗</a>
+    </nav>
+  </main>
+
+  <!-- Visualizador ampliado das fotos -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fechar foto">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Foto anterior">‹</button>
+    <img id="lightboxImage" src="" alt="Foto ampliada">
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Próxima foto">›</button>
+    <p class="lightbox-counter" id="lightboxCounter"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263b32">
+  <title>Uma carta de Natal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-shell locked">
+  <main class="password-screen" id="passwordScreen">
+    <section class="password-card">
+      <div class="password-ornament">✳</div>
+      <p class="eyebrow">UMA SURPRESA ESPECIAL</p>
+      <h1>Um presente<br><em>para você</em></h1>
+      <p class="password-message">Este cantinho guarda algumas lembranças. Digite a senha para entrar.</p>
+      <form id="passwordForm" class="password-form">
+        <label class="sr-only" for="sitePassword">Senha</label>
+        <input id="sitePassword" type="password" placeholder="Digite a senha" autocomplete="off" required>
+        <p class="password-error" id="passwordError" role="alert" aria-live="polite"></p>
+        <button class="password-submit" type="submit">Abrir meu presente ♥</button>
+      </form>
+      <small>FEITO COM CARINHO · DEZEMBRO 2026</small>
+    </section>
+  </main>
+
+  <div id="siteContent" class="site-content" hidden>
+  <iframe class="site-frame" name="conteudo" title="Cartão de Natal" src="inicio.html"></iframe>
+
+  <section class="music-player" aria-label="Player de música">
+    <audio id="backgroundAudio" preload="metadata"></audio>
+    <div class="music-info">
+      <span class="music-note" aria-hidden="true">♫</span>
+      <div class="music-text">
+        <strong id="musicTitle">Nossa playlist</strong>
+        <small id="musicStatus">Toque para começar a música</small>
+      </div>
+    </div>
+    <div class="music-controls">
+      <button id="musicPrev" type="button" aria-label="Música anterior" title="Anterior">‹</button>
+      <button id="musicToggle" class="music-toggle" type="button" aria-label="Tocar música" title="Tocar">▶</button>
+      <button id="musicNext" type="button" aria-label="Próxima música" title="Próxima">›</button>
+    </div>
+    <label class="volume-control" aria-label="Volume">
+      <span aria-hidden="true">♪</span>
+      <input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.65">
+    </label>
+  </section>
+  <script src="player.js"></script>
+  </div>
+  <script>
+    (() => {
+      const PASSWORD = "naluzi123";
+      const form = document.getElementById("passwordForm");
+      const input = document.getElementById("sitePassword");
+      const error = document.getElementById("passwordError");
+      const screen = document.getElementById("passwordScreen");
+      const content = document.getElementById("siteContent");
+
+      function unlock() {
+        screen.hidden = true;
+        content.hidden = false;
+        document.body.classList.remove("locked");
+      }
+
+      if (sessionStorage.getItem("cartaoDesbloqueado") === "sim") {
+        unlock();
+      }
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (input.value === PASSWORD) {
+          sessionStorage.setItem("cartaoDesbloqueado", "sim");
+          unlock();
+        } else {
+          error.textContent = "Essa não é a senha correta. Tente novamente. ♥";
+          input.value = "";
+          input.focus();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+COMO USAR A GALERIA AUTOMÁTICA
+
+1. Coloque suas fotos e vídeos nesta pasta (fotos).
+2. Formatos de imagem aceitos: JPG, JPEG, PNG, WEBP, GIF e AVIF.
+3. Formatos de vídeo aceitos: MP4, WEBM, OGV, MOV e M4V.
+4. Execute o arquivo gerar-galeria.bat, que fica na pasta principal do projeto.
+   É necessário ter Python 3 instalado no computador.
+5. O script criará/atualizará galeria.json automaticamente.
+6. Abra o site para conferir. Para publicar alterações, envie novamente todos
+   os arquivos do projeto ao Cloudflare Pages.
+
+DICAS
+- O nome de cada arquivo vira a legenda. Ex.: viagem-praia-01.jpg
+  aparece como "Viagem praia 01".
+- Use nomes simples, sem caracteres especiais, para evitar problemas.
+- A galeria é ordenada pelo nome do arquivo. Use 01, 02, 03 etc. para definir
+  a ordem desejada.
+- Não é necessário editar surpresa.html para adicionar ou remover mídias.
+- O site precisa ser servido por um servidor local ou hospedagem para que
+  o JavaScript consiga ler galeria.json. Abrir surpresa.html diretamente
+  com duplo clique pode bloquear o carregamento do JSON.
+- Para vídeos, MP4 (H.264/AAC) costuma oferecer a melhor compatibilidade
+  com celulares.

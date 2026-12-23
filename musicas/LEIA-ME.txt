@@ -1,0 +1,8 @@
+COLOQUE SUAS MÚSICAS NESTA PASTA
+
+Formatos aceitos: MP3, M4A, OGG, WAV, AAC e FLAC.
+Use nomes de arquivos para definir a ordem da playlist, por exemplo:
+01 - Música.mp3
+02 - Outra música.mp3
+
+Depois execute gerar-galeria.bat para atualizar galeria.json e playlist.json.
