@@ -17,7 +17,7 @@ function createMediaCard(item) {
   figure.className = "photo-card";
 
   const caption = document.createElement("figcaption");
-  caption.textContent = item.caption || item.name;
+  caption.textContent = "ㅤㅤ\nㅤㅤ ";
 
   if (item.type === "video") {
     const video = document.createElement("video");
@@ -58,7 +58,7 @@ function showPhoto(index) {
   currentPhoto = (index + photos.length) % photos.length;
   const photo = photos[currentPhoto];
   lightboxImage.src = photo.src;
-  lightboxImage.alt = photo.caption || photo.name;
+  lightboxImage.alt = " ";
   counter.textContent = `${currentPhoto + 1} / ${photos.length}`;
 }
 

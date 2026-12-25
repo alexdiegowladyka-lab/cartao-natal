@@ -59,7 +59,6 @@ def main():
             "name": path.name,
             "src": f"fotos/{path.name}",
             "type": media_type,
-            "caption": make_caption(path.name)
         })
 
     OUTPUT.write_text(

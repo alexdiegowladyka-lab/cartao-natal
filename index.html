@@ -11,16 +11,15 @@
   <main class="password-screen" id="passwordScreen">
     <section class="password-card">
       <div class="password-ornament">✳</div>
-      <p class="eyebrow">UMA SURPRESA ESPECIAL</p>
-      <h1>Um presente<br><em>para você</em></h1>
-      <p class="password-message">Este cantinho guarda algumas lembranças. Digite a senha para entrar.</p>
+      <p class="eyebrow">🎄 dingô Béu 🎄</p>
+      <h1>Uma<br>Lembrança<br><em>de Natal</em></h1>
+      <p class="password-message">Digite a senha para entrar.</p>
       <form id="passwordForm" class="password-form">
         <label class="sr-only" for="sitePassword">Senha</label>
         <input id="sitePassword" type="password" placeholder="Digite a senha" autocomplete="off" required>
         <p class="password-error" id="passwordError" role="alert" aria-live="polite"></p>
-        <button class="password-submit" type="submit">Abrir meu presente ♥</button>
+        <button class="password-submit" type="submit">Clique aqui para abrir</button>
       </form>
-      <small>FEITO COM CARINHO · DEZEMBRO 2026</small>
     </section>
   </main>
 
@@ -32,7 +31,7 @@
     <div class="music-info">
       <span class="music-note" aria-hidden="true">♫</span>
       <div class="music-text">
-        <strong id="musicTitle">Nossa playlist</strong>
+        <strong id="musicTitle">Playlist de Natal</strong>
         <small id="musicStatus">Toque para começar a música</small>
       </div>
     </div>
@@ -73,7 +72,7 @@
           sessionStorage.setItem("cartaoDesbloqueado", "sim");
           unlock();
         } else {
-          error.textContent = "Essa não é a senha correta. Tente novamente. ♥";
+          error.textContent = "Essa não é a senha correta. Tente novamente.";
           input.value = "";
           input.focus();
         }
